@@ -71,3 +71,4 @@ val documentsProviderPatch = bytecodePatch(
 
     extendWith("extensions/gtasa/documentsprovider.mpe")
 }
+
