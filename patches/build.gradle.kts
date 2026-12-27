@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "io.github.cxlmkidzz"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "GTA: SA DocumentsProvider Patch"
+        description = "DocumentsProvider patch for classic GTA: San Andreas (com.rockstargames.gtasa)"
+        source = "https://github.com/cxlmkidzz/gtasa-documents-provider-patch"
+        author = "cxlmkidzz"
+        contact = "https://github.com/cxlmkidzz/gtasa-documents-provider-patch/issues"
+        website = "https://github.com/cxlmkidzz/gtasa-documents-provider-patch"
         license = "GPLv3"
     }
 }
