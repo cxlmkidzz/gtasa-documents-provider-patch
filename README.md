@@ -7,10 +7,10 @@ Adds a `DocumentsProvider` (`Add documents provider`) to **GTA: San Andreas** (`
 - **Morphe Manager (recommended):** Open **Sources → `+`** and add this repository URL:
 
   ```text
-  https://github.com/cxlmkidzz/gtasa-patch
+  https://github.com/cxlmkidzz/gtasa-documents-provider-patch
   ```
 
-- **Manual `.mpp` download:** Open the [Releases page](https://github.com/cxlmkidzz/gtasa-patch/releases) and download the `.mpp` file under **Assets**.
+- **Manual `.mpp` download:** Open the [Releases page](https://github.com/cxlmkidzz/gtasa-documents-provider-patch/releases) and download the `.mpp` file under **Assets**.
 
 ## Compatibility
 
