@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-26T17:22:22",
-  "description": "## 1.0.0 (2026-12-26)\n\n### ✨ New Features\n\n* add GTA SA documents provider patch ([d7a8296](https://github.com/cxlmkidzz/gtasa-patch/commit/d7a8296ce4f1cdbc8f7a1640d84ba4f7732e6b19))\n* add GTA SA documents provider patch ([75582a9](https://github.com/cxlmkidzz/gtasa-patch/commit/75582a91a35c7352738719df5b2710b635efaa6a))\n* add GTA SA documents provider patch ([c85c189](https://github.com/cxlmkidzz/gtasa-patch/commit/c85c189c69709ea74f80ea8cccead60556e74f18))",
-  "download_url": "https://github.com/cxlmkidzz/gtasa-patch/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "created_at": "2026-12-27T08:16:06",
+  "description": "## [1.0.1](https://github.com/cxlmkidzz/gtasa-patch/compare/v1.0.0...v1.0.1) (2026-12-27)\n\n### 🐛 Bug Fixes\n\n* remove template example patch ([2ef53d4](https://github.com/cxlmkidzz/gtasa-patch/commit/2ef53d4492726f261b86bf4c64f7c8b16cad0de6))",
+  "download_url": "https://github.com/cxlmkidzz/gtasa-patch/releases/download/v1.0.1/patches-1.0.1.mpp",
   "signature_download_url": "",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
