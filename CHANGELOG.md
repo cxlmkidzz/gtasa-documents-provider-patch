@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/cxlmkidzz/gtasa-documents-provider-patch/compare/v1.0.1...v1.0.2) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* update patch branding and remove template example patch ([b5e9e45](https://github.com/cxlmkidzz/gtasa-documents-provider-patch/commit/b5e9e4585a1bcfc9788b7f54e0ef6266e3b5c349))
+
 ## [1.0.1](https://github.com/cxlmkidzz/gtasa-patch/compare/v1.0.0...v1.0.1) (2026-12-27)
 
 ### 🐛 Bug Fixes
