@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/cxlmkidzz/gtasa-patch/compare/v1.0.0...v1.0.1) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* remove template example patch ([2ef53d4](https://github.com/cxlmkidzz/gtasa-patch/commit/2ef53d4492726f261b86bf4c64f7c8b16cad0de6))
+
 ## 1.0.0 (2026-12-26)
 
 ### ✨ New Features
