@@ -5,21 +5,24 @@ Adds a `DocumentsProvider` (`Add documents provider`) to **GTA: San Andreas** (`
 ## Download
 
 - **Morphe Manager (recommended):** Open **Sources → `+`** and add this repository URL:
-```https://github.com/cxlmkidzz/gtasa-patch```
+
+  ```text
+  [https://github.com/cxlmkidzz/gtasa-patch](https://github.com/cxlmkidzz/gtasa-patch)
+  ```
 
 - **Manual `.mpp` download:** Open the [Releases page](https://github.com/cxlmkidzz/gtasa-patch/releases) and download the `.mpp` file under **Assets**.
 
 ## Compatibility
 
 - **Package:** `com.rockstargames.gtasa` (classic GTA: San Andreas)
-- **Minimum Android version:** Android 5.0 (API 21)
-- **Not enabled by default for:** Definitive Edition (`com.rockstargames.gtasa.de`) — edit `DocumentsProviderPatch.kt` to change or remove `compatibleWith` if you need a different package name.
+- **Minimum Android version:** Android 5.0 (API 21) — mainly useful on **Android 11+** where `/Android/data/` is restricted
+- **Not enabled by default for:** Definitive Edition (`com.rockstargames.gtasa.de`) — if you fork this repo and rebuild your own `.mpp`, edit `DocumentsProviderPatch.kt` to change or remove `compatibleWith`
 
 ## How to Install
 
-1. **Back up first:** Patching re-signs the APK. If you are replacing an unpatched Play Store install, you must uninstall it first — back up your saves (`files/GTASAsf*.b`) and `Android/obb/com.rockstargames.gtasa/` before uninstalling.
+1. **Back up first:** Patching re-signs the APK. Replacing an unpatched Play Store install requires uninstalling it first — back up your saves (`/Android/data/com.rockstargames.gtasa/files/GTASAsf*.b`) and `/Android/obb/com.rockstargames.gtasa/` before uninstalling (on Android 11+, accessing `/Android/data/` to back up may require a PC/ADB).
 2. **Clean APK only:** Patch an **unpatched** GTA: San Andreas APK inside Morphe Manager. Do not patch on top of an already-patched APK.
-3. **Combining with other patches (e.g., mod-loader patches):** Turn on **Settings → Patching → Expert mode**, select your clean original APK, tick both your other patch source's patches and **Add documents provider**, and build once. If your current app was signed with the same Morphe keystore, install the new build as an **Update** to keep your saves and data.
+3. **Combining with other patches (e.g., mod-loader patches):** Turn on **Settings → Patching → Expert mode**, select your clean original APK, tick both your other patch source's patches and **Add documents provider**, and build once. If your current app was signed with the same Morphe keystore, install the new build as an **Update** to keep your saves and data. *(If Android shows a signature conflict error instead of **Update**, cancel and back up your saves before uninstalling.)*
 4. Launch the game once after installing so it creates its folders.
 
 ## How to Access the Folders
