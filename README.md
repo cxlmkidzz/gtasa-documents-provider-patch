@@ -1,13 +1,13 @@
 # GTA: San Andreas DocumentsProvider (Morphe Patch)
 
-Adds a `DocumentsProvider` (`Add documents provider`) to **GTA: San Andreas** (`com.rockstargames.gtasa`) on Android (API 21+) so you can browse, copy, rename, and delete game files in `android_data`, `android_obb`, and internal `data` through Android's system Files app (`DocumentsUI`) without root.
+Adds a `DocumentsProvider` (`Add documents provider`) to **GTA: San Andreas** (`com.rockstargames.gtasa`) on Android (API 21+) so you can browse, create, edit, copy, rename, and delete game files in `android_data`, `android_obb`, and internal `data` through Android's system Files app (`DocumentsUI`) without root.
 
 ## Download
 
 - **Morphe Manager (recommended):** Open **Sources → `+`** and add this repository URL:
 
   ```text
-  [https://github.com/cxlmkidzz/gtasa-patch](https://github.com/cxlmkidzz/gtasa-patch)
+  https://github.com/cxlmkidzz/gtasa-patch
   ```
 
 - **Manual `.mpp` download:** Open the [Releases page](https://github.com/cxlmkidzz/gtasa-patch/releases) and download the `.mpp` file under **Assets**.
@@ -40,3 +40,5 @@ Open Android's stock **Files** app (`DocumentsUI`), open the sidebar (`≡`), an
 - **Replacing files with the same name:** Pasting a file that already exists does **not** overwrite it; it saves a copy named `filename (1).ext`. Force-stop GTA: San Andreas, **delete the old file first**, then copy the new one in.
 - **Top-level folders:** `android_data`, `android_obb`, and `data` cannot be renamed or deleted.
 - **Refreshing changes:** If a modified or replaced file still shows its old size, pull down or reopen the folder to refresh.
+
+*This repository does not host or distribute any APKs or copyrighted game files.*
